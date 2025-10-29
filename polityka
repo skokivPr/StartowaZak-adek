@@ -1,0 +1,37 @@
+Polityka Prywatności dla "Moja Strona Startowa Zakładek"
+Data ostatniej aktualizacji: 29 października 2025
+
+Niniejsza Polityka Prywatności opisuje, jakie informacje są przetwarzane przez rozszerzenie "Moja Strona Startowa Zakładek" (zwane dalej "Rozszerzeniem").
+
+Streszczenie (TL;DR)
+Rozszerzenie zostało zaprojektowane z myślą o Twojej prywatności.
+
+Brak zbierania danych osobowych: Nie gromadzimy, nie przechowujemy ani nie przesyłamy żadnych Twoich danych osobowych (jak imię, e-mail czy adres IP).
+
+Przechowywanie lokalne: Twoje zakładki, utworzone kategorie i ustawienia są zapisywane wyłącznie na Twoim komputerze w lokalnej pamięci przeglądarki (localStorage).
+
+Brak serwerów: Twórca rozszerzenia nie posiada serwerów, na które mogłyby być wysyłane Twoje dane. Nie mamy do nich dostępu.
+
+Minimalna transmisja danych: Jedynym przypadkiem, gdy dane opuszczają Twoją przeglądarkę, jest pobieranie ikon (favicons) dla Twoich zakładek z zewnętrznych usług.
+
+1. Jakie dane przetwarzamy?
+Rozszerzenie przetwarza dwa rodzaje danych, które użytkownik dobrowolnie udostępnia:
+
+Zaimportowane Zakładki: Dane pochodzące z pliku bookmarks.html, który użytkownik ręcznie wczytuje do rozszerzenia. Obejmuje to adresy URL i nazwy zapisanych stron.
+
+Dane Konfiguracyjne: Kategorie tworzone przez użytkownika oraz ustawienia personalizacji (np. wybór motywu, widok kompaktowy).
+
+2. Gdzie przechowywane są dane?
+Wszystkie powyższe dane (zaimportowane zakładki, kategorie i ustawienia) są przechowywane wyłącznie lokalnie w przeglądarce użytkownika przy użyciu mechanizmu localStorage.
+
+Dane te nigdy nie są wysyłane ani udostępniane twórcom Rozszerzenia ani żadnej innej stronie trzeciej powiązanej z twórcami. Użytkownik ma pełną kontrolę nad swoimi danymi i może je w każdej chwili usunąć, czyszcząc dane rozszerzenia lub pamięć lokalną przeglądarki.
+
+3. Zewnętrzne usługi i transmisja danych
+Rozszerzenie nie przesyła Twojej pełnej kolekcji zakładek ani ustawień na żadne serwery. Istnieją jednak dwa wyjątki, w których dochodzi do komunikacji z usługami firm trzecich w celu zapewnienia pełnej funkcjonalności:
+
+Pobieranie Ikon (Favicons): Aby wyświetlić ikony stron (favicons) przy Twoich zakładkach, Rozszerzenie wysyła zapytania do zewnętrznych, publicznych serwisów (takich jak Google Favicon Service, DuckDuckGo, Yandex). Zapytania te zawierają wyłącznie adres domeny (np. google.com) Twojej zakładki. Służy to tylko i wyłącznie pobraniu obrazu ikony.
+
+Pobieranie Zasobów Rozszerzenia: Interfejs Rozszerzenia wczytuje zasoby z publicznych sieci CDN (Content Delivery Network), w tym czcionki (Google Fonts) oraz ikony (Font Awesome z cdnjs.cloudflare.com). Usługi te mogą rejestrować standardowe informacje, takie jak adres IP, w ramach swoich dzienników dostępowych.
+
+4. Zmiany w Polityce Prywatności
+Zastrzegamy sobie prawo do wprowadzania zmian w niniejszej Polityce Prywatności. Wszelkie zmiany będą publikowane wraz z zaktualizowaną datą.
